@@ -40,6 +40,8 @@ git clone https://github.com/leiyzbest-web/ai-frontier "$HOME/.claude/skills/ai-
 | Chrome 或 Edge | PDF 生成用无头打印；Windows 自带 Edge，macOS/Linux 装 Chrome 即可 |
 
 > 缺 Chrome/Edge 或 `markdown` 时，报告仍会生成 `.md`，仅跳过 `.pdf`，不阻塞交付。
+>
+> **无需安装 aihot skill**——本 skill 直接调用公开的 aihot.virxact.com API 获取信息基线，完全自包含。
 
 ## 使用方法
 
